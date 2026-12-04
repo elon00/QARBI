@@ -11,32 +11,37 @@
       "name": "QARBIToken.sol",
       "symbol": "QARBI",
       "decimals": 18,
-      "verified": true,
-      "explorer": "https://sepolia.arbiscan.io/address/0x74aC6C166b67459feD730F83104481927e809FBF"
+      "verified": false,
+      "explorer": "https://sepolia.arbiscan.io/address/0x74aC6C166b67459feD730F83104481927e809FBF",
+      "verificationNote": "Pending Arbiscan Sepolia contract source verification (Phase III truth alignment)"
     },
     "AgentRegistry": {
       "address": "0x0B773c0D42143d2004F8D2B71d5306A4376Ef20f",
       "name": "AgentRegistry.sol",
-      "verified": true,
-      "explorer": "https://sepolia.arbiscan.io/address/0x0B773c0D42143d2004F8D2B71d5306A4376Ef20f"
+      "verified": false,
+      "explorer": "https://sepolia.arbiscan.io/address/0x0B773c0D42143d2004F8D2B71d5306A4376Ef20f",
+      "verificationNote": "Pending Arbiscan Sepolia contract source verification (Phase III truth alignment)"
     },
     "TaskMarket": {
       "address": "0x63c3212191872f755029Bb408D04D6d4700451Db",
       "name": "TaskMarket.sol",
-      "verified": true,
-      "explorer": "https://sepolia.arbiscan.io/address/0x63c3212191872f755029Bb408D04D6d4700451Db"
+      "verified": false,
+      "explorer": "https://sepolia.arbiscan.io/address/0x63c3212191872f755029Bb408D04D6d4700451Db",
+      "verificationNote": "Pending Arbiscan Sepolia contract source verification (Phase III truth alignment)"
     },
     "ConwayEngine": {
       "address": "0x758932A5D1215739793d34702394316651464486",
       "name": "ConwayEngine.sol",
-      "verified": true,
-      "explorer": "https://sepolia.arbiscan.io/address/0x758932A5D1215739793d34702394316651464486"
+      "verified": false,
+      "explorer": "https://sepolia.arbiscan.io/address/0x758932A5D1215739793d34702394316651464486",
+      "verificationNote": "Pending Arbiscan Sepolia contract source verification (Phase III truth alignment)"
     },
     "AgentWallet": {
       "address": "0x3a06A47f78c37dd30F28D6EE2EC3FD14E18b836a",
       "name": "AgentWallet.sol",
-      "verified": true,
-      "explorer": "https://sepolia.arbiscan.io/address/0x3a06A47f78c37dd30F28D6EE2EC3FD14E18b836a"
+      "verified": false,
+      "explorer": "https://sepolia.arbiscan.io/address/0x3a06A47f78c37dd30F28D6EE2EC3FD14E18b836a",
+      "verificationNote": "Pending Arbiscan Sepolia contract source verification (Phase III truth alignment)"
     }
   }
 }

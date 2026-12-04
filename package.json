@@ -1,7 +1,7 @@
 {
   "name": "qarbi-protocol",
   "version": "1.0.0",
-  "description": "QARBI Protocol — autonomous AI-agent coordination prototype on Arbitrum Sepolia with policy guardrails, task escrow, Conway state simulation, and PQC research interfaces.",
+  "description": "QARBI Protocol \u2014 autonomous AI-agent coordination prototype on Arbitrum Sepolia with policy guardrails, task escrow, Conway state simulation, and PQC research interfaces.",
   "type": "module",
   "author": {
     "name": "Martin Luther",
@@ -89,6 +89,7 @@
     "typescript": "~5.8.2"
   },
   "overrides": {
-    "tmp": "^0.2.7"
+    "tmp": "^0.2.7",
+    "ws": "^8.23.1"
   }
 }
