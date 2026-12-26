@@ -17,7 +17,7 @@ jobs:
         run: python3 scripts/rsi_engine.py
       - name: Upload REA/RSI diagnostic artifacts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rea-rsi-reports
           path: |
